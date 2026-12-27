@@ -4,6 +4,18 @@ Record durable choices that change source-of-truth language or process. Newest f
 
 ---
 
+## 2026-12-27 — Locale packs zh-CN and en-HK to v1
+
+| Field | Entry |
+|-------|-------|
+| **Decision** | Promote `zh-CN` and `en-HK` from stubs to **v1 rule packs**; zh-CN is not a conversion of zh-HK |
+| **Reason** | Multi-locale architecture needs real conventions for reviewers; primary scored cases remain zh-HK |
+| **Avoid** | Treating Simplified as find-replace Traditional; assuming MPF/HKD on Mainland-only surfaces |
+| **Touched** | `system/locales/zh-CN.md`, `en-HK.md`, `README.md`, `system/adaptation.md`, `work/regression-checklist.md` |
+| **Does not change** | Existing case scores; zh-HK pack; brand EN/zh-HK files until a brand ships zh-CN |
+
+---
+
 ## 2026-12-26 — UI chrome: Radix Themes + hard bans
 
 | Field | Entry |
