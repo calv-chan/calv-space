@@ -1,45 +1,82 @@
 # Locale pack: Simplified Chinese — Mainland-oriented (`zh-CN`)
 
-**Status: planned stub.** Do not treat as final. Native review required before production use.
+> Part of the locale-pack system. See [`README.md`](README.md) · [`_template.md`](_template.md) · [`../adaptation.md`](../adaptation.md).
 
-> Schema: [`_template.md`](_template.md) · Architecture: [`README.md`](README.md)
+**Status: v1 rules for method demo.** Native or near-native review still required before treating as production-final for a live Mainland product. This pack is **not** a character-conversion of `zh-HK.md`.
 
 ## Character set / script
 
-- Required: Simplified Chinese.
-- Leak: Traditional characters in zh-CN surfaces; mixed script without a product reason.
+- **Required:** Simplified Chinese.
+- **Leak:** Traditional characters on zh-CN surfaces; mixed script without a documented product reason.
+- **Normalization:** Do not “fix” Traditional→Simplified as adaptation. Re-write for Mainland lexicon and rhythm.
 
 ## Lexical defaults
 
-**Preferred (illustrative — confirm with native review)**  
-信息, 软件, 质量, 账户, 登录, 应用, 优惠, 用户 / 顾客 (context-dependent)
+**Preferred (illustrative Mainland UI defaults)**  
+信息, 软件, 质量, 账户, 登录, 应用, 优惠, 用户, 客户, 设置, 确认, 取消, 通知, 更新, 客服
 
-**Avoid for this pack**  
-HK-only defaults used without intent (資訊, 軟件, 登入, 應用程式 as the only form, etc.) when the surface is Mainland-targeted.
+**Avoid when the surface is Mainland-targeted**  
+| HK-leaning | Prefer for zh-CN |
+|------------|------------------|
+| 資訊 | 信息 |
+| 軟件 | 软件 |
+| 質素 (service quality sense) | 质量 |
+| 帳戶 | 账户 |
+| 登入 | 登录 |
+| 應用程式 | 应用 |
+| 閣下 / heavy 您 everywhere | 你 / 您 per brand policy |
 
-*Note: Hong Kong also has Simplified-facing contexts; do not assume zh-CN = “all Simplified.” If a HK Simplified pack is needed later, add it separately rather than overloading this file.*
+Product glossaries may lock exceptions (proper nouns, trademarked feature names).
 
 ## Source-language retention
 
-TBD — product-dependent. English feature names often remain in tech/UI; confirm per brand.
+- **Keep:** codes, IDs, flight numbers, many feature proper nouns, established English SKUs.
+- **Often localize:** generic buttons (登录, 提交, 取消), status labels, error explanation.
+- Brands may keep more English in tech-heavy UI; document in brand locale guidelines when that brand ships zh-CN.
 
 ## Pronouns and register
 
-TBD — market and brand specific. Do not copy zh-HK pronoun rules blindly.
+- **Market default:** 你 is common in consumer apps; 您 appears in formal service, finance, and some customer-care flows.
+- **Do not** copy zh-HK pronoun notes blindly (HK 你 norms differ by brand).
+- Brand overrides live in brand locale voice files when the brand ships this locale.
+
+| Brand (when it ships zh-CN) | Direction |
+|-----------------------------|-----------|
+| Halden | Warm 你; short sentences |
+| Lumen Route | Calm; 您 only where formality is real |
+| Folio Lane | Clear 你 in product UI; more formal in rejection/policy |
 
 ## Numbers, dates, times, currency
 
-TBD — typically RMB formatting for Mainland surfaces; date orders vary by product.
+- **Currency (Mainland surfaces):** CNY / 元 — e.g. ¥128 or 128元; follow product pattern; do not default to HK$.
+- **Dates:** YYYY年M月D日 is common in formal copy; numeric forms per product UI.
+- **Times:** Explicit timezone when the reader might not be in the same zone (travel).
+- **Numbers:** Prefer locale-appropriate separators per product; avoid HK$ and 港幣 on Mainland-only surfaces.
 
-## Domain notes
+## Domain notes (real usage only)
 
-TBD. No festival stereotypes. No superstition-as-copy.
+- **Travel:** Same claims discipline as other locales; document names and process labels follow Mainland wording when the product is Mainland-facing.
+- **Employment / profiles:** Avoid HK-only institutions (e.g. MPF) on pure Mainland surfaces; use local equivalents only when the product actually serves that market.
+- **Explicit non-goals:** Festival stereotypes, regional mockery, superstition-as-copy.
 
-## Adaptation principles
+## Adaptation principles for zh-CN
 
-Follow `system/adaptation.md`. Restructure for natural Mainland Simplified reading; do not treat as a character-conversion of zh-HK.
+- **Not** a script conversion of zh-HK. Information order, lexicon, and register are rebuilt.
+- Expect length change vs English; re-budget UI strings after adapt.
+- Tone traps: overly HK lexicon, overly formal government tone for consumer apps, false cheer in negative status.
+- Leak checks: Traditional characters; HK terms (資訊, 登入, 應用程式) on Mainland-targeted UI; HKD on CNY-only surfaces.
+
+## Contrast with zh-HK (quick)
+
+| Topic | zh-HK | zh-CN (this pack) |
+|-------|-------|-------------------|
+| Script | Traditional | Simplified |
+| Info / software | 資訊 / 軟件 | 信息 / 软件 |
+| Login / app | 登入 / 應用程式 | 登录 / 应用 |
+| Currency default | HKD | CNY (Mainland surfaces) |
+| Open roles (Folio, if shipped) | 職位空缺 | Confirm local product term — do not assume 职位空缺 without glossary |
 
 ## Review
 
-- Native or near-native review required: **yes**
-- Known gaps: full lexicon, pronoun policy, currency/date standards, brand overrides
+- Native or near-native review before production: **yes**
+- Known gaps: full sector glossaries per brand; optional separate “HK Simplified” pack if needed later (do not overload this file)

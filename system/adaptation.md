@@ -35,6 +35,15 @@ Adaptation is a system-level skill. Locale packs supply market rules; this docum
 | Tone personality | No | Yes |
 | Claims and risk | Claims policy (system) | Sector rules in brand guidelines |
 
+## Pack pairing (this repo)
+
+| From → to | Read |
+|-----------|------|
+| EN → zh-HK | `locales/zh-HK.md` + brand `*.zh-HK` |
+| EN → zh-CN | `locales/zh-CN.md` — **not** a conversion of zh-HK |
+| EN tuned for HK | `locales/en-HK.md` as market checklist |
+| zh-HK → zh-CN | Rebuild; do not character-swap |
+
 ## Multi-locale releases
 
 When more than one target locale ships:
