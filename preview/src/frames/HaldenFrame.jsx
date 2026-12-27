@@ -1,55 +1,52 @@
-import { useState } from "react";
 import { Button, Card, Flex, Heading, Text } from "@radix-ui/themes";
+import { useLocale } from "../locale.jsx";
 
 const copy = {
   en: {
-    title: "Halden — no classes yet",
-    body: "No classes booked yet. Browse nearby sessions or start a small group of your own.",
+    surface: "Community · empty state",
+    title: "No classes booked yet",
+    body: "Browse nearby sessions or start a small group of your own.",
     primary: "Browse sessions",
     secondary: "Start a group",
   },
   "zh-HK": {
-    title: "Halden — 尚未預留課程",
-    body: "你還沒有預留課程。可以瀏覽附近的活動，或自己開一個小群組。",
+    surface: "社群 · 空白狀態",
+    title: "你還沒有預留課程",
+    body: "可以瀏覽附近的活動，或自己開一個小群組。",
     primary: "瀏覽活動",
     secondary: "開立群組",
   },
 };
 
 export function HaldenFrame() {
-  const [locale, setLocale] = useState("en");
+  const { locale } = useLocale();
   const t = copy[locale];
 
   return (
     <Flex direction="column" gap="3">
-      <Flex gap="2">
-        <Button variant={locale === "en" ? "solid" : "soft"} onClick={() => setLocale("en")}>
-          EN
-        </Button>
-        <Button
-          variant={locale === "zh-HK" ? "solid" : "soft"}
-          onClick={() => setLocale("zh-HK")}
-        >
-          zh-HK
-        </Button>
-      </Flex>
+      <Text size="1" color="gray">
+        {t.surface}
+      </Text>
+      {/* Roomier empty state — short sentences, two clear paths */}
       <Card size="3">
-        <Flex direction="column" gap="3">
+        <Flex direction="column" gap="4" align="start" py="2">
           <Text size="1" color="gray">
-            Fictional brand · plain text only
+            Halden · fictional · plain text
           </Text>
-          <Heading size="4">{t.title}</Heading>
-          <Text as="p" size="3">
+          <Heading size="5">{t.title}</Heading>
+          <Text as="p" size="3" style={{ maxWidth: "28rem" }}>
             {t.body}
           </Text>
           <Flex gap="2" wrap="wrap">
-            <Button>{t.primary}</Button>
-            <Button variant="outline">{t.secondary}</Button>
+            <Button size="3">{t.primary}</Button>
+            <Button size="3" variant="soft">
+              {t.secondary}
+            </Button>
           </Flex>
         </Flex>
       </Card>
       <Text size="1" color="gray">
-        Source: work/halden-empty-and-push (illustrative placement)
+        Source: work/halden-empty-and-push · illustrative placement only
       </Text>
     </Flex>
   );
