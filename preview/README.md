@@ -2,7 +2,7 @@
 
 **Not required** to judge the content system. Cases under `work/` remain the source of truth.
 
-This folder is a thin React shell so reviewers can see **final strings in neutral chrome**.
+Thin React shell so reviewers can see **final strings in neutral chrome**.
 
 ## Stack
 
@@ -17,6 +17,12 @@ This folder is a thin React shell so reviewers can see **final strings in neutra
 - Fictional names only as plain text: Halden, Lumen Route, Folio Lane
 - No invented metrics
 
+## Behaviour
+
+- Default locale: **zh-HK** (HK-first)
+- Locale toggle is global; preference stored in `localStorage`
+- Surfaces differ by case: Lumen day-of alert, Halden empty state, Folio status panel
+
 ## Run locally
 
 ```bash
@@ -25,16 +31,12 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints. Pages:
-
-| Route | Strings from |
-|-------|----------------|
+| Route | Surface |
+|-------|---------|
 | `/` | Index |
-| `/lumen` | Lumen Route irregular-ops (push / connection risk) |
-| `/halden` | Halden empty state |
-| `/folio` | Folio Lane not selected |
-
-EN / zh-HK toggle is local UI only; adaptation judgment stays in the case folders.
+| `/lumen` | Day-of / connection risk |
+| `/halden` | Empty classes |
+| `/folio` | Application not selected |
 
 ## Attribution
 
