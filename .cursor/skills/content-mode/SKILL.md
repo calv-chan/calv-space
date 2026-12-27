@@ -33,8 +33,8 @@ Router for this repo’s content system. Inspired by rigorous multi-step agent m
 1. `content-prioritize` → write `01-prioritize.md` (or equivalent)
 2. `content-brief` → write `02-brief.md`
 3. `content-draft` → write source draft
-4. `content-adapt-zh-hk` (and/or other locale packs per brief) → write adaptation notes + target strings
-5. `content-evaluate` → write scores against all four rubrics
+4. Adapt: `content-adapt-zh-hk` and/or `content-adapt` for other packs in the brief → notes + target strings
+5. `content-evaluate` → scores using master **locale-quality** + other three rubrics
 6. Revise if any score ≤ 2 or Risk ≤ 2
 7. `content-audit` → audit notes + final strings (still pending human review if flagged)
 
@@ -81,8 +81,9 @@ Case folder layout: see `work/lumen-route-irregular-ops/README.md`.
 - `system/adaptation.md`
 - `system/locales/README.md`
 - Active brand under `brands/<brand>/`
-- `rubrics/` when evaluating
+- `rubrics/locale-quality.md` and other rubrics when evaluating
 - Stage skills under `.cursor/skills/content-*/`
+- Optional samples: `work/locale-samples/`
 
 ## Non-goals
 
