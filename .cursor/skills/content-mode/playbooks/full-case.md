@@ -20,11 +20,11 @@ Use for a complete content request that should become a scored case under `work/
 3. **Draft (source)** — `content-draft`  
    Output: source strings + invented-term list.
 
-4. **Adapt** — per target locale (`content-adapt-zh-hk` for zh-HK; other packs via `system/adaptation.md` + locale file)  
-   Output: target strings + adaptation notes.
+4. **Adapt** — `content-adapt-zh-hk` for zh-HK; `content-adapt` for zh-CN, en-HK, or multi-locale  
+   Output: target strings + adaptation notes per locale. Do not convert zh-HK → zh-CN by character swap.
 
 5. **Evaluate** — `content-evaluate`  
-   Output: four scores per relevant locale. Risk ≤ 2 blocks. Locale quality ≤ 2 blocks that locale.
+   Output: four scores; locale quality via **master** `rubrics/locale-quality.md` + active pack(s). Risk ≤ 2 blocks. Locale quality ≤ 2 blocks that locale.
 
 6. **Revise** if needed — then re-evaluate material changes.
 

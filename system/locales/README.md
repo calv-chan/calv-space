@@ -2,6 +2,8 @@
 
 Locale rules are **language-oriented and pluggable**. The method (lifecycle, prioritize, brief, claims, risk) is locale-agnostic. Each locale pack owns what changes when the reader’s language and market change.
 
+**Scoring:** use the master rubric [`rubrics/locale-quality.md`](../../rubrics/locale-quality.md). Packs supply conventions; they are not parallel full rubrics.
+
 ## Active packs
 
 | Pack | File | Status |
@@ -27,14 +29,15 @@ Use [`_template.md`](_template.md) when adding a pack. Minimum sections:
 
 - **System locale pack** = market defaults and hard constraints (script, core lexicon, formatting).
 - **Brand voice/guidelines (locale-specific files)** = how *this brand* speaks in that locale.
-- **Locale-quality rubric** = today `rubrics/zh-hk-quality.md` for zh-HK. Add a parallel rubric when a locale is scored in evaluate.
+- **Locale-quality rubric (master)** = universal 1–4 anchors; apply with the active pack.
+- **Worked example** = `rubrics/zh-hk-quality.md` for zh-HK illustrations only.
 
 ## Adding a locale
 
 1. Copy `_template.md` → `xx-YY.md` (BCP 47 style where practical).
 2. Fill every required section; mark unknowns explicitly rather than guessing.
 3. Add a row to the table above.
-4. If the locale will be scored in evaluate, add locale-quality rubric anchors for that pack.
+4. Score with **locale-quality** master rubric; optional short worked-example page if needed.
 5. Update brand packs only when that brand actually ships the locale.
 
 ## Principles that stay outside locale packs
@@ -44,3 +47,4 @@ Use [`_template.md`](_template.md) when adding a pack. Minimum sections:
 - Lifecycle and prioritization
 - Brief schema (including target locale fields)
 - Light regression checklist: `work/regression-checklist.md`
+- Multi-pack string sample: `work/locale-samples/`

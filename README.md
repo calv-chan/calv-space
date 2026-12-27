@@ -10,15 +10,16 @@ Real company names from any private brief stay out of every file.
 
 1. **System overview** — start in `system/` (lifecycle, adaptation, locale packs, brief schema, prioritization, claims policy).
 2. **One voice** — open any brand under `brands/` (voice + guidelines + channels + glossary + annotated strings). Try `brands/lumen-route/` first.
-3. **One rubric** — look at `rubrics/` for the four anchored scorecards.
+3. **One rubric** — `rubrics/` (voice, UX, **locale-quality** master, risk). zh-HK worked example: `zh-hk-quality.md`.
 4. **How to read a case** — [`work/README.md`](work/README.md).
 5. **Cases** under `work/`:
    - [`lumen-route-irregular-ops`](work/lumen-route-irregular-ops/) — disruption / connection at risk
    - [`halden-empty-and-push`](work/halden-empty-and-push/) — empty state + reminder push
    - [`folio-lane-rejection`](work/folio-lane-rejection/) — application not selected
-6. **Visuals** — [`docs/visuals/`](docs/visuals/) (lifecycle, method vs brand, score card, side-by-side, design-system notes).
-7. **Decision log** — [`work/decision-log.md`](work/decision-log.md).
-8. **Optional string preview** — [`preview/`](preview/) (Radix Themes; run locally; not required to judge the method).
+6. **Locale samples** — [`work/locale-samples/`](work/locale-samples/) (EN / zh-HK / zh-CN / en-HK on one alert).
+7. **Visuals** — [`docs/visuals/`](docs/visuals/).
+8. **Decision log** — [`work/decision-log.md`](work/decision-log.md).
+9. **Optional string preview** — [`preview/`](preview/) (Radix Themes; local run).
 
 ## How the work is structured
 
@@ -26,9 +27,9 @@ Real company names from any private brief stay out of every file.
 |--------|---------|
 | `system/` | Method: lifecycle, adaptation, locale packs, schemas, prioritization, claims policy |
 | `brands/` | Source of truth per brand: voice, guidelines, channels, glossary, annotated examples (EN + zh-HK) |
-| `rubrics/` | Anchored scorecards for voice, UX writing, locale quality, and risk |
+| `rubrics/` | Voice, UX, **locale-quality (master)**, risk; zh-HK worked example |
 | `.cursor/skills/` | Stage skills plus **content-mode** (router) |
-| `work/` | Cases + how to read them + decision log |
+| `work/` | Cases + locale samples + how to read + decision log + regression checklist |
 | `docs/visuals/` | Markdown/Mermaid illustrations for reviewers |
 | `preview/` | Optional Radix Themes frames for string placement (local run) |
 
@@ -57,8 +58,10 @@ The method is reusable. The brands disagree with each other on purpose so the sa
 5. Channel-depth guidelines.
 6. Additional cases (Halden + Folio Lane).
 7. Reviewer layer.
-8. Visual layer (Mermaid + design-system notes).
-9. **Optional UI preview** (this change) — Radix Themes scaffold + hard bans.
+8. Visual layer.
+9. Optional UI preview (Radix).
+10. Locale packs zh-CN / en-HK v1.
+11. **Master locale-quality + multi-pack samples** (this change).
 
 ---
 

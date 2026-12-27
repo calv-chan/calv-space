@@ -6,8 +6,10 @@ disable-model-invocation: true
 
 # content-adapt-zh-hk
 
+Specialized entry for the primary locale in this repo. Same method as `content-adapt` with pack fixed to zh-HK.
+
 ## When to use
-Source draft exists and zh-HK is in scope. For other locales, follow `system/adaptation.md` and the matching locale pack; add a dedicated skill when that locale is active often.
+Source draft exists and zh-HK is in scope. For zh-CN, en-HK, or multi-locale in one pass, prefer `content-adapt`.
 
 ## Procedure
 1. Read `system/adaptation.md` (locale-agnostic rules).
