@@ -4,6 +4,18 @@ Record durable choices that change source-of-truth language or process. Newest f
 
 ---
 
+## 2026-12-27 — Master locale-quality rubric
+
+| Field | Entry |
+|-------|-------|
+| **Decision** | One **master** locale-quality rubric for all languages; locale packs hold conventions/restrictions; `zh-hk-quality.md` becomes a worked example |
+| **Reason** | Avoid parallel full rubrics per language; matches “universal method + local constraints” architecture |
+| **Avoid** | Separate competing score systems per locale; treating zh-CN as conversion of zh-HK |
+| **Touched** | `rubrics/locale-quality.md`, `rubrics/zh-hk-quality.md`, `work/locale-samples/`, score-card visual, locales README |
+| **Does not change** | Existing case numeric scores; Risk/Voice/UX rubrics |
+
+---
+
 ## 2026-12-27 — Locale packs zh-CN and en-HK to v1
 
 | Field | Entry |
