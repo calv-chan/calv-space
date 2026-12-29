@@ -1,13 +1,9 @@
-# Tool memory (`work/memory/`)
+# Tool memory
 
-Three **roles**, one folder. Do not merge into a single file.
+| Path | Role | Edit style |
+|------|------|------------|
+| [`../../HANDOFF.md`](../../HANDOFF.md) | **Current** snapshot | Replace sections when phase changes |
+| [`project-log.md`](project-log.md) | **Timeline** | Append only |
+| [`decision-log.md`](decision-log.md) | **Binding rules** | Add rows when a rule must stick |
 
-| File | Question | Edit style |
-|------|----------|------------|
-| [`handoff.md`](handoff.md) | What is true **now**? | Update / replace sections when phase changes |
-| [`project-log.md`](project-log.md) | What happened **when**? | **Append** only (newest first) |
-| [`decision-log.md`](decision-log.md) | Which **rules still bind**? | Add rows for durable glossary/architecture choices |
-
-**Root pointer:** [`../../HANDOFF.md`](../../HANDOFF.md) — short entry for tools that open the repo root first.
-
-**Regression after content edits:** [`../regression-checklist.md`](../regression-checklist.md).
+One handoff (repo root). Two logs (this folder). No duplicate filenames elsewhere.
