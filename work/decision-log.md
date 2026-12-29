@@ -4,6 +4,18 @@ Record durable choices that change source-of-truth language or process. Newest f
 
 ---
 
+## 2026-12-29 — Handoff for humans and other AI tools
+
+| Field | Entry |
+|-------|-------|
+| **Decision** | Add root `HANDOFF.md` as the pick-up file: current state, mental model, paths, change process |
+| **Reason** | Other tools and collaborators should not re-derive spine status from chat history |
+| **Avoid** | Duplicating the full README reading path inside HANDOFF; keep HANDOFF as state + rules |
+| **Touched** | `HANDOFF.md`, root `README.md` |
+| **Does not change** | Content method, cases, rubrics |
+
+---
+
 ## 2026-12-27 — Master locale-quality rubric
 
 | Field | Entry |

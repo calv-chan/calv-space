@@ -6,6 +6,8 @@ It shows how to design a reusable method, write to three deliberately different 
 
 Real company names from any private brief stay out of every file.
 
+**AI / collaborator handoff:** start at [`HANDOFF.md`](HANDOFF.md) (state, mental model, where to pick up).
+
 ## Ten-minute reading path
 
 1. **System overview** — start in `system/` (lifecycle, adaptation, locale packs, brief schema, prioritization, claims policy).
@@ -28,14 +30,16 @@ Real company names from any private brief stay out of every file.
 | `system/` | Method: lifecycle, adaptation, locale packs, schemas, prioritization, claims policy |
 | `brands/` | Source of truth per brand: voice, guidelines, channels, glossary, annotated examples (EN + zh-HK) |
 | `rubrics/` | Voice, UX, **locale-quality (master)**, risk; zh-HK worked example |
-| `.cursor/skills/` | Stage skills plus **content-mode** (router) |
+| `.cursor/skills/` | Stage skills plus **content-mode** (router) and **content-adapt** |
 | `work/` | Cases + locale samples + how to read + decision log + regression checklist |
 | `docs/visuals/` | Markdown/Mermaid illustrations for reviewers |
+| `docs/pr-batching.md` | Theme-complete PR rules |
 | `preview/` | Optional Radix Themes frames for string placement (local run) |
+| `HANDOFF.md` | State + mental model for humans and other AI tools |
 
 ## Skills
 
-Stage skills: `content-prioritize`, `content-brief`, `content-draft`, `content-adapt-zh-hk`, `content-evaluate`, `content-audit`.
+Stage skills: `content-prioritize`, `content-brief`, `content-draft`, `content-adapt` / `content-adapt-zh-hk`, `content-evaluate`, `content-audit`.
 
 **Router:** `content-mode` — playbooks `full-case`, `single-stage`, `audit-only`, `revise-from-scores`.
 
@@ -61,7 +65,8 @@ The method is reusable. The brands disagree with each other on purpose so the sa
 8. Visual layer.
 9. Optional UI preview (Radix).
 10. Locale packs zh-CN / en-HK v1.
-11. **Master locale-quality + multi-pack samples** (this change).
+11. Master locale-quality + multi-pack samples + skill alignment.
+12. **Handoff doc** (this change) — `HANDOFF.md` for collaborators and other tools.
 
 ---
 
