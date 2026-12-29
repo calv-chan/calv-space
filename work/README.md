@@ -36,6 +36,6 @@ This folder holds end-to-end cases. Each case is a judgment record, not a dump o
 - Adaptation: `system/adaptation.md`
 - Locale packs: `system/locales/`
 - Rubrics: `rubrics/`
-- Glossary change log: [`decision-log.md`](decision-log.md)
+- **Tool memory:** [`memory/`](memory/) (handoff · project-log · decision-log)
 - Visuals: `docs/visuals/`
 - Router skill: `.cursor/skills/content-mode/`
