@@ -2,13 +2,23 @@
 
 Illustration only. Canonical strings live in each case’s `final-strings.md`.
 
-## Lumen Route — push (connection at risk)
+## Lumen Route — push (shipped)
 
 | EN | zh-HK |
 |----|-------|
 | Your inbound flight is delayed. This may affect your connection. Check options in the app or speak with staff at the transfer desk. | 你的入境航班延誤，可能影響轉機。請在應用程式查看選項，或到轉機櫃台查詢。 |
 
-**What adaptation did:** kept structure (fact → impact → actions); used HK terms; did not invent claims.
+**What adaptation did:** fact → impact → actions; HK terms; no invented claims.
+
+## Lumen Route — rejected (do not ship)
+
+| Type | Example |
+|------|---------|
+| Breezy | Heads up! Your flight’s running a bit late ✈️ We’ll sort your connection. |
+| Invented claim | We will rebook you automatically and cover hotel costs. |
+| Wrong pack for zh-HK | 您的进港航班延误了…请在软件中查看… (Simplified / Mainland-leaning) |
+
+Full scoring notes: `work/lumen-route-irregular-ops/05-evaluate.md`.
 
 ## Halden — empty state
 

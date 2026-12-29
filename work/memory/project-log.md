@@ -35,33 +35,33 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 
 ---
 
+## 2026-12-29 ~22:20 HKT — Richer Lumen judgment evidence
+
+| Field | Entry |
+|-------|-------|
+| **Phase** | building (content depth; still no new brands) |
+| **Actor** | human + assistant |
+| **Done** | Lumen `05-evaluate` phrase-level notes + rejected alternatives; master locale-quality named; Folio multi-pack sample; side-by-side rejected row |
+| **Not done / deferred** | Heavy visual redesign; new brands; Halden multi-pack sample |
+| **Why** | Evidence density > more scaffolding |
+| **Artifacts** | `work/lumen-route-irregular-ops/05-evaluate.md`, `work/locale-samples/folio-not-selected.md`, `docs/visuals/side-by-side.md` |
+| **Follow-up** | Owner regression checklist after merge; optional return to pause |
+| **Rollback hint** | Revert this PR; scores philosophy unchanged |
+
+---
+
 ## 2026-12-29 ~22:05 HKT — Memory folder scaffold
 
 | Field | Entry |
 |-------|-------|
 | **Phase** | pause + documentation |
 | **Actor** | human + assistant |
-| **Done** | Moved three roles into `work/memory/`; thin root `HANDOFF.md` pointer |
+| **Done** | `work/memory/`; thin root `HANDOFF.md` |
 | **Not done / deferred** | New product work |
-| **Why** | One folder for discovery; keep three roles separate |
-| **Artifacts** | `work/memory/*`, root `HANDOFF.md`, PR #14 |
-| **Follow-up** | Merge #14; append here on later sessions |
-| **Rollback hint** | Revert PR; spine unchanged |
-
----
-
-## 2026-12-29 ~21:55 HKT — Handoff + project log introduced
-
-| Field | Entry |
-|-------|-------|
-| **Phase** | pause + documentation |
-| **Actor** | human + assistant |
-| **Done** | First handoff + project-log + decision-log linking |
-| **Not done / deferred** | Folder scaffold (done in next entry) |
-| **Why** | Repo-native memory for other tools |
-| **Artifacts** | PR `feat/agent-handoff` |
-| **Follow-up** | Folder refine |
-| **Rollback hint** | Revert handoff commits |
+| **Why** | One folder; three roles |
+| **Artifacts** | PR #14 |
+| **Follow-up** | Content depth when owner asks |
+| **Rollback hint** | Revert #14; spine unchanged |
 
 ---
 
@@ -71,11 +71,11 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 |-------|-------|
 | **Phase** | pause |
 | **Actor** | human + assistant |
-| **Done** | #13 on main verified; owner chose pause |
-| **Not done / deferred** | Case hygiene, second sample, Pages |
-| **Why** | Spine complete enough to review |
+| **Done** | #13 verified; pause chosen |
+| **Not done / deferred** | Then: case hygiene, samples |
+| **Why** | Spine complete enough |
 | **Artifacts** | PR #13 |
-| **Follow-up** | README path only |
+| **Follow-up** | Memory then content depth |
 | **Rollback hint** | N/A |
 
 ---
@@ -88,10 +88,10 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 | **Actor** | human + assistant |
 | **Done** | locale-quality master; samples; content-adapt; pr-batching |
 | **Not done / deferred** | Full zh-CN scored case |
-| **Why** | One rubric, packs hold conventions |
+| **Why** | One rubric; packs hold conventions |
 | **Artifacts** | PR #13 |
 | **Follow-up** | Pause |
-| **Rollback hint** | Revert #13; decision-log still records rule |
+| **Rollback hint** | decision-log keeps rule |
 
 ---
 
@@ -106,7 +106,7 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 | **Why** | Real multi-locale rules |
 | **Artifacts** | `system/locales/zh-CN.md`, `en-HK.md` |
 | **Follow-up** | Master locale-quality |
-| **Rollback hint** | Cases stay zh-HK-first |
+| **Rollback hint** | Cases zh-HK-first |
 
 ---
 
@@ -116,12 +116,12 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 |-------|-------|
 | **Phase** | building (optional UI) |
 | **Actor** | human + assistant |
-| **Done** | `preview/`; hard bans; zh-HK default |
+| **Done** | `preview/`; hard bans |
 | **Not done / deferred** | Deploy |
-| **Why** | String-in-context without Company X |
+| **Why** | String-in-context |
 | **Artifacts** | `preview/` |
 | **Follow-up** | Locale depth |
-| **Rollback hint** | Content system independent of preview |
+| **Rollback hint** | Content independent of preview |
 
 ---
 
@@ -131,12 +131,12 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 |-------|-------|
 | **Phase** | building |
 | **Actor** | human + assistant |
-| **Done** | Halden + Folio cases; reviewer layer; Mermaid; 職位空缺 |
+| **Done** | Halden + Folio cases; Mermaid; 職位空缺 |
 | **Not done / deferred** | Marketing site |
-| **Why** | Finish portfolio spine sequence |
-| **Artifacts** | `work/*` cases, `docs/visuals/` |
+| **Why** | Finish spine sequence |
+| **Artifacts** | cases, `docs/visuals/` |
 | **Follow-up** | Preview / locales |
-| **Rollback hint** | 職位空缺 remains in decision-log |
+| **Rollback hint** | 職位空缺 in decision-log |
 
 ---
 
@@ -146,11 +146,11 @@ Also: binding rules → `decision-log.md`; phase change → `handoff.md`; conten
 |-------|-------|
 | **Phase** | building |
 | **Actor** | human + assistant |
-| **Done** | calv-space; system; brands; Lumen case; multi-locale; content-mode |
-| **Not done / deferred** | Later cases, visuals, preview (since done) |
-| **Why** | Method vs brand; PR workflow as signal |
+| **Done** | calv-space; system; brands; Lumen; multi-locale; content-mode |
+| **Not done / deferred** | Later cases (since done) |
+| **Why** | Method vs brand |
 | **Artifacts** | `system/`, `brands/`, skills |
-| **Follow-up** | Channel depth + cases |
+| **Follow-up** | Channel depth |
 | **Rollback hint** | Spine is the product |
 
 ---

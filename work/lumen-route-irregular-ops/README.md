@@ -1,25 +1,27 @@
-# Case: Lumen Route — Irregular operations (connection at risk)
+# Case: Lumen Route — irregular operations (connection at risk)
 
-End-to-end case that forces priority, claims discipline, and zh-HK adaptation at once.
+**Brand:** Lumen Route  
+**Surfaces:** push + in-app alert + buttons  
+**Locales scored:** EN (voice/UX/risk), zh-HK (all four; locale quality via **master** rubric + zh-HK pack)  
+**Human review:** required (disruption / connection risk)
 
-## Request
+## Why this case exists
 
-Inbound long-haul flight delayed 2h40. Passenger has a same-day connection to Taipei. Need passenger-facing copy for:
+Forces prioritize, claims discipline, and adaptation at once. Reviewers should read evaluate for **phrase-level evidence** and **rejected alternatives**, not only the score table.
 
-1. Push notification
-2. In-app alert (slightly longer)
-3. Primary / secondary actions
+## Files
 
-Audience includes Hong Kong–based travelers. Both English and zh-HK required.
+| File | Role |
+|------|------|
+| `01-prioritize.md` | Priority + human-review flag |
+| `02-brief.md` | Locked terms, forbidden claims |
+| `03-draft-en.md` | Source draft |
+| `04-adapt-zh-HK.md` | Target + adaptation notes |
+| `05-evaluate.md` | Scores, phrase evidence, rejected alternatives |
+| `06-revise-and-audit.md` | Polish + audit |
+| `final-strings.md` | Candidate release set (pending human review) |
 
-## Files in this case
+## Related
 
-| File | Content |
-|------|---------|
-| `01-prioritize.md` | Language Impact Review |
-| `02-brief.md` | Completed brief |
-| `03-draft-en.md` | English draft + invented terms |
-| `04-adapt-zh-HK.md` | zh-HK adaptation notes |
-| `05-evaluate.md` | Four rubric scores |
-| `06-revise-and-audit.md` | Revision + audit notes |
-| `final-strings.md` | Final EN + zh-HK strings |
+- Multi-pack string demo (not a full case): `work/locale-samples/lumen-connection-alert.md`
+- Visual contrast: `docs/visuals/side-by-side.md`
