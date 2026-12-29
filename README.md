@@ -6,7 +6,7 @@ It shows how to design a reusable method, write to three deliberately different 
 
 Real company names from any private brief stay out of every file.
 
-**AI / collaborator handoff:** start at [`HANDOFF.md`](HANDOFF.md) (state, mental model, where to pick up).
+**AI / collaborator handoff:** [`HANDOFF.md`](HANDOFF.md) (current state) · [`work/project-log.md`](work/project-log.md) (timeline) · [`work/decision-log.md`](work/decision-log.md) (binding rules).
 
 ## Ten-minute reading path
 
@@ -31,11 +31,11 @@ Real company names from any private brief stay out of every file.
 | `brands/` | Source of truth per brand: voice, guidelines, channels, glossary, annotated examples (EN + zh-HK) |
 | `rubrics/` | Voice, UX, **locale-quality (master)**, risk; zh-HK worked example |
 | `.cursor/skills/` | Stage skills plus **content-mode** (router) and **content-adapt** |
-| `work/` | Cases + locale samples + how to read + decision log + regression checklist |
+| `work/` | Cases + samples + decision-log + **project-log** + regression checklist |
 | `docs/visuals/` | Markdown/Mermaid illustrations for reviewers |
 | `docs/pr-batching.md` | Theme-complete PR rules |
 | `preview/` | Optional Radix Themes frames for string placement (local run) |
-| `HANDOFF.md` | State + mental model for humans and other AI tools |
+| `HANDOFF.md` | Current state for humans and other AI tools |
 
 ## Skills
 
@@ -66,7 +66,7 @@ The method is reusable. The brands disagree with each other on purpose so the sa
 9. Optional UI preview (Radix).
 10. Locale packs zh-CN / en-HK v1.
 11. Master locale-quality + multi-pack samples + skill alignment.
-12. **Handoff doc** (this change) — `HANDOFF.md` for collaborators and other tools.
+12. **Handoff + project log** — static memory for tools (`HANDOFF.md`, `work/project-log.md`).
 
 ---
 

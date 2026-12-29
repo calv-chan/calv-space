@@ -1,9 +1,21 @@
 # Handoff — calv-space
 
 **Audience:** humans and other AI tools picking up this repo.  
-**Read this first**, then the root `README.md` ten-minute path.
+**Read this first**, then [`work/project-log.md`](work/project-log.md) (timeline), then the root `README.md` ten-minute path.
 
 Last updated: 2026-12-29 (status: build pause — option A).
+
+---
+
+## Three memory files (do not collapse into one)
+
+| File | Question it answers |
+|------|---------------------|
+| **This file (`HANDOFF.md`)** | What is true **now**? What must not be rebuilt? |
+| [`work/project-log.md`](work/project-log.md) | What happened **when**, in order? What did we try? |
+| [`work/decision-log.md`](work/decision-log.md) | Which **rules still bind** (glossary, architecture)? |
+
+Tools should **append** the project log, **update** this snapshot when phase changes, and **add decision-log rows** only for durable rules.
 
 ---
 
@@ -27,10 +39,11 @@ Real company names from private briefs stay **out of every file**.
 | Skills (`.cursor/skills/`) | Done — stage skills + `content-mode` router + `content-adapt` |
 | Cases (`work/`) | Done — Lumen irregular-ops, Halden empty+push, Folio rejection |
 | Locale samples | Done — `work/locale-samples/` multi-pack Lumen alert |
-| Reviewer layer | Done — `work/README.md`, `work/decision-log.md` |
+| Reviewer layer | Done — `work/README.md`, decision-log, **project-log** |
 | Visuals | Done — Mermaid under `docs/visuals/` |
 | Preview | Done — Radix Themes under `preview/` (local `npm run dev`) |
 | Locale packs zh-CN / en-HK | Done — v1 rules (not stubs) |
+| Static tool memory | Done — HANDOFF + project-log + decision-log |
 
 **Default next action:** none required. Owner chose **pause and use** (reviewer path + regression only after edits).
 
@@ -58,6 +71,7 @@ Real company names from private briefs stay **out of every file**.
 
 | Need | Path |
 |------|------|
+| **Timeline / recover context** | [`work/project-log.md`](work/project-log.md) |
 | Reviewer walkthrough | `README.md` |
 | How to read a case | `work/README.md` |
 | Durable decisions | `work/decision-log.md` |
@@ -75,8 +89,9 @@ Real company names from private briefs stay **out of every file**.
 2. Prefer **theme-complete** PRs (`docs/pr-batching.md`).
 3. PR test plan = atomic claims; tick only what you verified on the branch.
 4. After merge (or before, on the branch): run `work/regression-checklist.md` if glossary, locales, skills, cases, rubrics, or preview changed.
-5. Log durable method/glossary choices in `work/decision-log.md`.
-6. Update the **Current state** / **Last updated** lines in this file when the project phase changes (e.g. leave pause, add deploy).
+5. **Append** `work/project-log.md` (date, time HKT, done, deferred, artifacts, follow-up).
+6. Log durable method/glossary choices in `work/decision-log.md`.
+7. Update **Current state** / **Last updated** in this file when the project phase changes.
 
 **Regression is not a daily ritual.** No change → no need to “run regression for its own sake.”
 
@@ -99,8 +114,10 @@ Invented biography, client lists, real brand names, model-calling scripts as the
 
 ## Quick start for another AI
 
-1. Read **this file**.
-2. Read `README.md` reading path.
-3. If editing content: `content-mode` → stage skills; score locale with `rubrics/locale-quality.md` + active pack.
-4. If unsure of a past decision: `work/decision-log.md`.
-5. Do not reopen the full spine unless the owner requests a new theme.
+1. Read **this file** (now).
+2. Skim **newest entries** in `work/project-log.md`.
+3. Read `README.md` reading path if doing content work.
+4. If editing content: `content-mode` → stage skills; score locale with `rubrics/locale-quality.md` + active pack.
+5. If unsure of a binding rule: `work/decision-log.md`.
+6. Before finishing a session: append project-log; update this snapshot if phase changed.
+7. Do not reopen the full spine unless the owner requests a new theme.

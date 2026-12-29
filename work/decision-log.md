@@ -2,16 +2,18 @@
 
 Record durable choices that change source-of-truth language or process. Newest first.
 
+For **chronology** (what happened when), use [`project-log.md`](project-log.md). For **current snapshot**, use [`../HANDOFF.md`](../HANDOFF.md).
+
 ---
 
-## 2026-12-29 — Handoff for humans and other AI tools
+## 2026-12-29 — Handoff + project log as static tool memory
 
 | Field | Entry |
 |-------|-------|
-| **Decision** | Add root `HANDOFF.md` as the pick-up file: current state, mental model, paths, change process |
-| **Reason** | Other tools and collaborators should not re-derive spine status from chat history |
-| **Avoid** | Duplicating the full README reading path inside HANDOFF; keep HANDOFF as state + rules |
-| **Touched** | `HANDOFF.md`, root `README.md` |
+| **Decision** | Maintain three memories: `HANDOFF.md` (now), `project-log.md` (timeline), `decision-log.md` (binding rules) |
+| **Reason** | Tools need recoverable history and optimization signal, not only a state snapshot |
+| **Avoid** | Stuffing full chronology into HANDOFF; skipping project-log on merges |
+| **Touched** | `HANDOFF.md`, `work/project-log.md`, README |
 | **Does not change** | Content method, cases, rubrics |
 
 ---
